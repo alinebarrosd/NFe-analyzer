@@ -144,7 +144,7 @@ Pull requests são bem-vindos! Áreas de melhoria:
 
 ## 📄 Licença
 
-MIT — veja [LICENSE](LICENSE) para detalhes.
+MIT, veja [LICENSE](LICENSE) para detalhes.
 
 ---
 
