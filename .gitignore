@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+dist/
+build/
+.DS_Store
+
+# Dados sensíveis — nunca versionar XMLs reais de NF-e
+data/xmls/*.xml
+!data/xmls/exemplo_nfe.xml
+
+# Relatórios gerados
+reports/*.xlsx
+reports/*.csv
